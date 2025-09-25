@@ -1,0 +1,89 @@
+{
+  "groups": [
+    {
+      "name": "mongoconfig",
+      "type": "com.basic.mongodb.springdata.MongoConfig",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "mongoconfig.cluster",
+      "type": "java.lang.Integer",
+      "description": "是否使用集群模式",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    },
+    {
+      "name": "mongoconfig.cold-uri",
+      "type": "java.lang.String",
+      "description": "冷数据库连接地址",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    },
+    {
+      "name": "mongoconfig.connect-timeout",
+      "type": "java.lang.Integer",
+      "description": "连接超时时间,单位毫秒",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    },
+    {
+      "name": "mongoconfig.db-name",
+      "type": "java.lang.String",
+      "description": "数据库名称",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    },
+    {
+      "name": "mongoconfig.map-package",
+      "type": "java.lang.String",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    },
+    {
+      "name": "mongoconfig.max-wait-time",
+      "type": "java.lang.Integer",
+      "description": "最大等待时间，单位毫秒",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    },
+    {
+      "name": "mongoconfig.password",
+      "type": "java.lang.String",
+      "description": "数据库密码",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    },
+    {
+      "name": "mongoconfig.room-db-name",
+      "type": "java.lang.String",
+      "description": "群组数据库名称",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    },
+    {
+      "name": "mongoconfig.separate",
+      "type": "java.lang.Boolean",
+      "description": "是否启用冷热分离",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    },
+    {
+      "name": "mongoconfig.socket-timeout",
+      "type": "java.lang.Integer",
+      "description": "套接字超时，单位毫秒",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    },
+    {
+      "name": "mongoconfig.transaction",
+      "type": "java.lang.Boolean",
+      "description": "是否启用事务处理",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    },
+    {
+      "name": "mongoconfig.uri",
+      "type": "java.lang.String",
+      "description": "数据库链接",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    },
+    {
+      "name": "mongoconfig.username",
+      "type": "java.lang.String",
+      "description": "数据库用户名称",
+      "sourceType": "com.basic.mongodb.springdata.MongoConfig"
+    }
+  ],
+  "hints": []
+}

@@ -1,0 +1,114 @@
+{
+  "groups": [
+    {
+      "name": "swagger",
+      "type": "com.basic.common.swagger2.SwaggerProperties",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.contact",
+      "type": "com.basic.common.swagger2.SwaggerProperties$Contact",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties",
+      "sourceMethod": "public com.basic.common.swagger2.SwaggerProperties.Contact getContact() "
+    }
+  ],
+  "properties": [
+    {
+      "name": "swagger.base-package",
+      "type": "java.lang.String",
+      "description": "swagger解析的包路径",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.base-path",
+      "type": "java.util.List<java.lang.String>",
+      "description": "swagger解析的url规则",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.contact.email",
+      "type": "java.lang.String",
+      "description": "联系人email",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties$Contact"
+    },
+    {
+      "name": "swagger.contact.name",
+      "type": "java.lang.String",
+      "description": "联系人",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties$Contact"
+    },
+    {
+      "name": "swagger.contact.url",
+      "type": "java.lang.String",
+      "description": "联系人url",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties$Contact"
+    },
+    {
+      "name": "swagger.description",
+      "type": "java.lang.String",
+      "description": "描述",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.docket",
+      "type": "java.util.Map<java.lang.String,com.basic.common.swagger2.SwaggerProperties$DocketInfo>",
+      "description": "分组文档",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.enabled",
+      "type": "java.lang.Boolean",
+      "description": "是否开启swagger",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.exclude-path",
+      "type": "java.util.List<java.lang.String>",
+      "description": "在basePath基础上需要排除的url规则",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.global-operation-parameters",
+      "type": "java.util.List<com.basic.common.swagger2.SwaggerProperties$GlobalOperationParameter>",
+      "description": "全局参数配置",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.host",
+      "type": "java.lang.String",
+      "description": "host信息",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.license",
+      "type": "java.lang.String",
+      "description": "许可证",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.license-url",
+      "type": "java.lang.String",
+      "description": "许可证URL",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.terms-of-service-url",
+      "type": "java.lang.String",
+      "description": "服务条款URL",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.title",
+      "type": "java.lang.String",
+      "description": "标题",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    },
+    {
+      "name": "swagger.version",
+      "type": "java.lang.String",
+      "description": "版本",
+      "sourceType": "com.basic.common.swagger2.SwaggerProperties"
+    }
+  ],
+  "hints": []
+}

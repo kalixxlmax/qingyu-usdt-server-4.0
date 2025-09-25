@@ -1,0 +1,132 @@
+{
+  "groups": [
+    {
+      "name": "translator",
+      "type": "com.basic.translate.entity.TranslatorConfig",
+      "sourceType": "com.basic.translate.entity.TranslatorConfig"
+    },
+    {
+      "name": "translator.baidu",
+      "type": "com.basic.translate.entity.BaiduTranslator",
+      "sourceType": "com.basic.translate.entity.BaiduTranslator"
+    },
+    {
+      "name": "translator.sogou",
+      "type": "com.basic.translate.entity.SogouTranslator",
+      "sourceType": "com.basic.translate.entity.SogouTranslator"
+    },
+    {
+      "name": "translator.youdao",
+      "type": "com.basic.translate.entity.YoudaoTranslator",
+      "sourceType": "com.basic.translate.entity.YoudaoTranslator"
+    }
+  ],
+  "properties": [
+    {
+      "name": "translator.baidu.appid",
+      "type": "java.lang.String",
+      "description": "百度翻译 appId",
+      "sourceType": "com.basic.translate.entity.BaiduTranslator"
+    },
+    {
+      "name": "translator.baidu.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.basic.translate.entity.BaiduTranslator"
+    },
+    {
+      "name": "translator.baidu.is-enabled",
+      "type": "java.lang.Boolean",
+      "description": "是否开启Baidu翻译功能",
+      "sourceType": "com.basic.translate.entity.BaiduTranslator"
+    },
+    {
+      "name": "translator.baidu.salt",
+      "type": "java.lang.Integer",
+      "description": "百度翻译加密盐值",
+      "sourceType": "com.basic.translate.entity.BaiduTranslator"
+    },
+    {
+      "name": "translator.baidu.secret-key",
+      "type": "java.lang.String",
+      "description": "百度翻译秘钥",
+      "sourceType": "com.basic.translate.entity.BaiduTranslator"
+    },
+    {
+      "name": "translator.baidu.url",
+      "type": "java.lang.String",
+      "description": "百度翻译URL",
+      "sourceType": "com.basic.translate.entity.BaiduTranslator"
+    },
+    {
+      "name": "translator.sogou.appid",
+      "type": "java.lang.String",
+      "description": "搜狗翻译 appId",
+      "sourceType": "com.basic.translate.entity.SogouTranslator"
+    },
+    {
+      "name": "translator.sogou.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.basic.translate.entity.SogouTranslator"
+    },
+    {
+      "name": "translator.sogou.is-enabled",
+      "type": "java.lang.Boolean",
+      "description": "是否开启搜狗翻译",
+      "sourceType": "com.basic.translate.entity.SogouTranslator"
+    },
+    {
+      "name": "translator.sogou.salt",
+      "type": "java.lang.String",
+      "description": "搜狗翻译加密盐值",
+      "sourceType": "com.basic.translate.entity.SogouTranslator"
+    },
+    {
+      "name": "translator.sogou.secret-key",
+      "type": "java.lang.String",
+      "description": "搜狗翻译秘钥",
+      "sourceType": "com.basic.translate.entity.SogouTranslator"
+    },
+    {
+      "name": "translator.sogou.url",
+      "type": "java.lang.String",
+      "description": "搜狗翻译URL",
+      "sourceType": "com.basic.translate.entity.SogouTranslator"
+    },
+    {
+      "name": "translator.type",
+      "type": "java.lang.String",
+      "description": "翻译类型",
+      "sourceType": "com.basic.translate.entity.TranslatorConfig"
+    },
+    {
+      "name": "translator.youdao.appid",
+      "type": "java.lang.String",
+      "description": "有道翻译appId",
+      "sourceType": "com.basic.translate.entity.YoudaoTranslator"
+    },
+    {
+      "name": "translator.youdao.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.basic.translate.entity.YoudaoTranslator"
+    },
+    {
+      "name": "translator.youdao.is-enabled",
+      "type": "java.lang.Boolean",
+      "description": "是否开启有道翻译",
+      "sourceType": "com.basic.translate.entity.YoudaoTranslator"
+    },
+    {
+      "name": "translator.youdao.secret-key",
+      "type": "java.lang.String",
+      "description": "有道翻译秘钥",
+      "sourceType": "com.basic.translate.entity.YoudaoTranslator"
+    },
+    {
+      "name": "translator.youdao.url",
+      "type": "java.lang.String",
+      "description": "有道翻译URL",
+      "sourceType": "com.basic.translate.entity.YoudaoTranslator"
+    }
+  ],
+  "hints": []
+}
